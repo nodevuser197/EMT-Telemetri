@@ -1,0 +1,21 @@
+{
+  "name": "my-cli-app",
+  "version": "1.0.0",
+  "description": "A simple command line application with three options.",
+  "main": "src/index.js",
+  "bin": {
+    "my-cli-app": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": [
+    "cli",
+    "command-line",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC"
+}

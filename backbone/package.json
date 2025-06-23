@@ -1,0 +1,24 @@
+{
+  "name": "tetra-telemetri-test-utility",
+  "version": "1.0.1",
+  "description": "Tetra Telemetri Utilites Testing",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodevnixuser/Tetra-Telemetri-Test-Utility.git"
+  },
+  "author": "Melih Özübek",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/nodevnixuser/Tetra-Telemetri-Test-Utility/issues"
+  },
+  "homepage": "https://github.com/nodevnixuser/Tetra-Telemetri-Test-Utility#readme",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "xlsx": "^0.18.5"
+  }
+}

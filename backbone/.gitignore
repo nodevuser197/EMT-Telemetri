@@ -1,0 +1,7 @@
+node_modules/
+Websocket/recordings/
+Websocket/logs/
+logs/
+TimingTest/logs/
+*.log
+.pm2/

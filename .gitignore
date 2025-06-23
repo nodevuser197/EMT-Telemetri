@@ -1,0 +1,42 @@
+# Bağımlılıklar
+node_modules/
+.pnp
+.pnp.js
+
+# Derleme çıktıları
+dist/
+build/
+out/
+
+# Gömülü / STM32 derleme çıktıları
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+Debug/
+Release/
+
+# Loglar
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ortam dosyaları
+.env
+.env.local
+.env.*.local
+
+# Editör / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Geçici
+*.tmp
+*.bak
